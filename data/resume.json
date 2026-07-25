@@ -1,0 +1,85 @@
+{
+  "annee": 2025,
+  "arrondissements": {
+    "1": {
+      "nb_ventes": 279,
+      "prix_m2_median": 12238
+    },
+    "2": {
+      "nb_ventes": 385,
+      "prix_m2_median": 11198
+    },
+    "3": {
+      "nb_ventes": 733,
+      "prix_m2_median": 12027
+    },
+    "4": {
+      "nb_ventes": 568,
+      "prix_m2_median": 12908
+    },
+    "5": {
+      "nb_ventes": 915,
+      "prix_m2_median": 11854
+    },
+    "6": {
+      "nb_ventes": 763,
+      "prix_m2_median": 14235
+    },
+    "7": {
+      "nb_ventes": 927,
+      "prix_m2_median": 14095
+    },
+    "8": {
+      "nb_ventes": 684,
+      "prix_m2_median": 12120
+    },
+    "9": {
+      "nb_ventes": 1161,
+      "prix_m2_median": 10909
+    },
+    "10": {
+      "nb_ventes": 1490,
+      "prix_m2_median": 9400
+    },
+    "11": {
+      "nb_ventes": 2456,
+      "prix_m2_median": 10000
+    },
+    "12": {
+      "nb_ventes": 1642,
+      "prix_m2_median": 9062
+    },
+    "13": {
+      "nb_ventes": 1515,
+      "prix_m2_median": 8694
+    },
+    "14": {
+      "nb_ventes": 1618,
+      "prix_m2_median": 9543
+    },
+    "15": {
+      "nb_ventes": 3131,
+      "prix_m2_median": 9512
+    },
+    "16": {
+      "nb_ventes": 2468,
+      "prix_m2_median": 11000
+    },
+    "17": {
+      "nb_ventes": 2566,
+      "prix_m2_median": 10186
+    },
+    "18": {
+      "nb_ventes": 3143,
+      "prix_m2_median": 8907
+    },
+    "19": {
+      "nb_ventes": 1560,
+      "prix_m2_median": 8106
+    },
+    "20": {
+      "nb_ventes": 1999,
+      "prix_m2_median": 8382
+    }
+  }
+}

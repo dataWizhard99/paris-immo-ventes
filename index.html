@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ventes immobilières — Paris</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Ventes immobilières — Paris</h1>
+    <p class="subtitle" id="subtitle">Appartements vendus en 2025 · source : DVF (data.gouv.fr)</p>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <ul id="arrondissement-list" class="arr-list"></ul>
+    </aside>
+    <main class="map-wrap">
+      <div id="map"></div>
+      <div id="map-empty" class="map-empty">
+        <p>Sélectionnez un arrondissement à gauche pour voir les ventes sur la carte.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
